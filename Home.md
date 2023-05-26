@@ -24,8 +24,11 @@ O sistema utilizado o Itrabs é de 3-Camadas
 
 Aqui estão os links relacionados ao projeto:
 
-- Repositório completo: [https://github.com/PedroV1dal/ITrabs-New-Version](https://github.com/PedroV1dal/ITrabs-New-Version]
-- Repositório do Front-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client](https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client]
-- Repositório do Back-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend](https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend]
+- Repositório completo: [https://github.com/PedroV1dal/ITrabs-New-Version]
+(https://github.com/PedroV1dal/ITrabs-New-Version)
+- Repositório do Front-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client]
+(https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client)
+- Repositório do Back-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend]
+(https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend)
 
 Sinta-se à vontade para explorar os repositórios e obter mais informações sobre o projeto Itrabs.
