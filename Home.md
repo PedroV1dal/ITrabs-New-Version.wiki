@@ -1,1 +1,23 @@
-Welcome to the ITrabs-New-Version wiki!
+* # Itrabs 
+
+##  **O projeto:**
+
+O projeto Itrabs surgiu com a intenção de revolucionar a relação entre clientes e contratantes no contexto dos projetos freelancers, inspirado em plataformas conhecidas como o Workana. A nossa ideia é criar um sistema simplificado, uma vez que identificamos que os sistemas atuais são muito burocráticos e exigem muito esforço para a efetivação de contratos.
+
+O diferencial do Itrabs é oferecer um ambiente mais justo, no qual os usuários não precisam necessariamente pagar para ter vantagens. Embora ofereçamos planos pagos com recursos extras, o tratamento dado a todos os usuários será igualitário. Acreditamos na democratização do acesso às oportunidades e no estímulo ao crescimento profissional.
+
+No Itrabs, adotamos um modelo inverso ao convencional. Em vez de os contratantes postarem projetos e os freelancers enviarem propostas, aqui são os freelancers que criam seus próprios anúncios dentro da plataforma, chamados de "anúncios de serviços". Dessa forma, os contratantes podem analisar esses anúncios e identificar se o perfil do profissional atende às suas necessidades. Isso proporciona mais liberdade e autonomia aos freelancers na busca por oportunidades.
+
+A comunicação entre contratantes e freelancers pode ser feita tanto dentro do aplicativo, por meio de um sistema de chat, quanto através do WhatsApp, caso o profissional queira uma interação mais próxima. No entanto, ressaltamos que qualquer comportamento suspeito ou violação das diretrizes da plataforma pode ser denunciado enviando o link com a prova para o e-mail dos administradores ([xxxxx@itrabs.com](mailto:xxxxx@itrabs.com)).
+
+## **Arquitetura**
+
+O sistema utilizado o Itrabs é de 3-Camadas
+
+* Camada de Apresentação (Front-end React): É responsável pela interface do usuário e pela interação com o usuário. O React consome as APIs REST fornecidas pelo back-end Django para obter e enviar dados.
+
+* Camada de Serviços/API (Back-end Django): Nessa camada, são criadas as APIs REST que expõem os endpoints para as operações do sistema. Elas podem lidar com a autenticação JWT, receber solicitações do front-end React, processar as ações solicitadas e retornar as respostas adequadas.
+
+* Camada de Armazenamento de Dados (MySQL): Essa camada abriga o banco de dados MySQL, que é utilizado para armazenar e recuperar os dados da aplicação. O back-end Django se comunica com o banco de dados para realizar operações de leitura e gravação de dados.
+
+## **Links**
