@@ -31,7 +31,7 @@ Aqui estão os links relacionados ao projeto:
 - Repositório do Front-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client]
   - https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client
 
-O projeto foi inicializado através do vite, onde está sendo utilizado o react com javascript e o tailwincss para a estilização.
+O projeto foi inicializado através do vite `npm create vite@latest`, onde está sendo utilizado o react com javascript e o tailwincss para a estilização.
 
 Conta com apoio de algumas bibliotecas do react como:
   - react-router-dom: para gerenciamento de rotas na aplicação.
