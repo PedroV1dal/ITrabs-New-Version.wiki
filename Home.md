@@ -45,7 +45,7 @@ Conta com apoio de algumas bibliotecas do react como:
 - Repositório do Back-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend]
   - https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend
 
-O projeto do lado do servidor foi criado através do django `djanog-admin startproject <name>` com o apoio das seguintes dependências: 
+O projeto do lado do servidor foi criado através do django `django-admin startproject <name>` com o apoio das seguintes dependências: 
 
   - Django 4.2.1: um framework web em Python para desenvolvimento rápido e limpo.
   - django-cors-headers 4.0.0: uma biblioteca para lidar com os cabeçalhos CORS (Cross-Origin Resource Sharing) no Django.
