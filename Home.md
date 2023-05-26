@@ -54,7 +54,7 @@ O projeto do lado do servidor foi
   - djangorestframework-simplejwt 5.2.2: uma biblioteca para implementação de autenticação JWT (JSON Web Tokens) no Django.
   - mysqlclient 2.1.1: um pacote Python para conexão e interação com bancos de dados MySQL.
 
-##Banco de Dados
+## Banco de Dados
 
 No projeto Itrabs, utilizamos o banco de dados MySQL para armazenar e recuperar os dados da aplicação. O MySQL é um sistema de gerenciamento de banco de dados relacional amplamente utilizado devido à sua confiabilidade, desempenho e facilidade de uso.
 
