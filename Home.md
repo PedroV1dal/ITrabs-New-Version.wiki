@@ -26,8 +26,28 @@ Aqui estão os links relacionados ao projeto:
 
 - Repositório completo: [https://github.com/PedroV1dal/ITrabs-New-Version]
   - https://github.com/PedroV1dal/ITrabs-New-Version
+
+### Front-End
 - Repositório do Front-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client]
   - https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client
+
+O projeto foi inicializado através do vite, onde está sendo utilizado o react com javascript e o tailwincss para a estilização.
+
+Conta com apoio de algumas bibliotecas do react como:
+  - react-router-dom: para gerenciamento de rotas na aplicação.
+  - axios: para fazer requisições HTTP.
+  - @phosphor-icons/react: uma biblioteca de ícones para uso na interface.
+  - redux: para gerenciamento de estado global
+  - react-redux: para integração do Redux com o React
+  - @reduxjs/toolkit: uma coleção de utilitários para facilitar o uso do Redux.
+
+### Back-End
 - Repositório do Back-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend]
   - https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend
 
+  - Django 4.2.1: um framework web em Python para desenvolvimento rápido e limpo.
+  - django-cors-headers 4.0.0: uma biblioteca para lidar com os cabeçalhos CORS (Cross-Origin Resource Sharing) no Django.
+  - django-multiselectfield 0.1.12: um campo de seleção múltipla personalizado para o Django.
+  - djangorestframework 3.14.0: um framework para construção de APIs REST no Django.
+  - djangorestframework-simplejwt 5.2.2: uma biblioteca para implementação de autenticação JWT (JSON Web Tokens) no Django.
+  - mysqlclient 2.1.1: um pacote Python para conexão e interação com bancos de dados MySQL.
