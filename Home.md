@@ -20,4 +20,12 @@ O sistema utilizado o Itrabs é de 3-Camadas
 
 * Camada de Armazenamento de Dados (MySQL): Essa camada abriga o banco de dados MySQL, que é utilizado para armazenar e recuperar os dados da aplicação. O back-end Django se comunica com o banco de dados para realizar operações de leitura e gravação de dados.
 
-## **Links**
+## Links
+
+Aqui estão os links relacionados ao projeto:
+
+- Repositório completo: [https://github.com/PedroV1dal/ITrabs-New-Version](https://github.com/PedroV1dal/ITrabs-New-Version]
+- Repositório do Front-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client](https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/client]
+- Repositório do Back-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend](https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend]
+
+Sinta-se à vontade para explorar os repositórios e obter mais informações sobre o projeto Itrabs.
