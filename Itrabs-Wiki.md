@@ -1,4 +1,4 @@
-# Itrabs 
+* # Itrabs 
 
 ##  **O projeto:**
 
@@ -10,8 +10,8 @@ O sistema utiliza de uma forma inversa, ou seja, invés dos contratantes postare
 
 O sistema utilizado o Itrabs é de 3-Camadas
 
-1. Camada de Apresentação (Front-end React): É responsável pela interface do usuário e pela interação com o usuário. O React consome as APIs REST fornecidas pelo back-end Django para obter e enviar dados.
+* Camada de Apresentação (Front-end React): É responsável pela interface do usuário e pela interação com o usuário. O React consome as APIs REST fornecidas pelo back-end Django para obter e enviar dados.
 
-2. Camada de Serviços/API (Back-end Django): Nessa camada, são criadas as APIs REST que expõem os endpoints para as operações do sistema. Elas podem lidar com a autenticação JWT, receber solicitações do front-end React, processar as ações solicitadas e retornar as respostas adequadas.
+* Camada de Serviços/API (Back-end Django): Nessa camada, são criadas as APIs REST que expõem os endpoints para as operações do sistema. Elas podem lidar com a autenticação JWT, receber solicitações do front-end React, processar as ações solicitadas e retornar as respostas adequadas.
 
-3. Camada de Armazenamento de Dados (MySQL): Essa camada abriga o banco de dados MySQL, que é utilizado para armazenar e recuperar os dados da aplicação. O back-end Django se comunica com o banco de dados para realizar operações de leitura e gravação de dados.
+* Camada de Armazenamento de Dados (MySQL): Essa camada abriga o banco de dados MySQL, que é utilizado para armazenar e recuperar os dados da aplicação. O back-end Django se comunica com o banco de dados para realizar operações de leitura e gravação de dados.
