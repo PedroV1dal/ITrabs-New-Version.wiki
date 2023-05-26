@@ -2,9 +2,13 @@
 
 ##  **O projeto:**
 
-O projeto surgiu a partir da ideia de conectar e aproximar a relação de clientes e contratantes para projetos freelancer, inspirado no famoso workana, a ideia é criar um sistema simplificado, pois identificamos que os sistemas atuais são muitos burocráticos e exigem muito esforço para que seja realizado um contrato de fato. O Itrabs fornece um sistema mais justo, onde você não precisa necessáriamente pagar para sair a frente, apesar de ter os planos pagos, onde são liberados recursos extras, mas o tratamento será de igual para igual com todos os usuários. 
+O projeto Itrabs surgiu com a intenção de revolucionar a relação entre clientes e contratantes no contexto dos projetos freelancers, inspirado em plataformas conhecidas como o Workana. A nossa ideia é criar um sistema simplificado, uma vez que identificamos que os sistemas atuais são muito burocráticos e exigem muito esforço para a efetivação de contratos.
 
-O sistema utiliza de uma forma inversa, ou seja, invés dos contratantes postarem e os freelancers mandarem proposta, aqui os freelancers que criam os seus próprios posts, o que chamamos de anúncios dentro da plataforma, e assim os contratantes analisam e identificam se o perfil do profissional satisfaz o que ele busca. A comunicação pode ser feita tanto dentro do aplicativo, onde o contratante inicia uma conversa através de um sistema de chat ou se o profissional quiser, poderá disponibilizar o whatsapp para uma interação mais próxi, porém qualquer atitude suspeito ou que viole algo, pode-se mandar o link com a prova para o email dos administradores ( xxxxx@itrabs.com )
+O diferencial do Itrabs é oferecer um ambiente mais justo, no qual os usuários não precisam necessariamente pagar para ter vantagens. Embora ofereçamos planos pagos com recursos extras, o tratamento dado a todos os usuários será igualitário. Acreditamos na democratização do acesso às oportunidades e no estímulo ao crescimento profissional.
+
+No Itrabs, adotamos um modelo inverso ao convencional. Em vez de os contratantes postarem projetos e os freelancers enviarem propostas, aqui são os freelancers que criam seus próprios anúncios dentro da plataforma, chamados de "anúncios de serviços". Dessa forma, os contratantes podem analisar esses anúncios e identificar se o perfil do profissional atende às suas necessidades. Isso proporciona mais liberdade e autonomia aos freelancers na busca por oportunidades.
+
+A comunicação entre contratantes e freelancers pode ser feita tanto dentro do aplicativo, por meio de um sistema de chat, quanto através do WhatsApp, caso o profissional queira uma interação mais próxima. No entanto, ressaltamos que qualquer comportamento suspeito ou violação das diretrizes da plataforma pode ser denunciado enviando o link com a prova para o e-mail dos administradores ([xxxxx@itrabs.com](mailto:xxxxx@itrabs.com)).
 
 ## **Arquitetura**
 
