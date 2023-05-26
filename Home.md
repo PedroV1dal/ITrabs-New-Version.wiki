@@ -20,7 +20,7 @@ O sistema utilizado o Itrabs é de 3-Camadas
 
 * Camada de Armazenamento de Dados (MySQL): Essa camada abriga o banco de dados MySQL, que é utilizado para armazenar e recuperar os dados da aplicação. O back-end Django se comunica com o banco de dados para realizar operações de leitura e gravação de dados.
 
-## Links
+## Links e Repositórios
 
 Aqui estão os links relacionados ao projeto:
 
@@ -45,9 +45,17 @@ Conta com apoio de algumas bibliotecas do react como:
 - Repositório do Back-end: [https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend]
   - https://github.com/PedroV1dal/ITrabs-New-Version/tree/main/backend
 
+O projeto do lado do servidor foi
+
   - Django 4.2.1: um framework web em Python para desenvolvimento rápido e limpo.
   - django-cors-headers 4.0.0: uma biblioteca para lidar com os cabeçalhos CORS (Cross-Origin Resource Sharing) no Django.
   - django-multiselectfield 0.1.12: um campo de seleção múltipla personalizado para o Django.
   - djangorestframework 3.14.0: um framework para construção de APIs REST no Django.
   - djangorestframework-simplejwt 5.2.2: uma biblioteca para implementação de autenticação JWT (JSON Web Tokens) no Django.
   - mysqlclient 2.1.1: um pacote Python para conexão e interação com bancos de dados MySQL.
+
+##Banco de Dados
+
+No projeto Itrabs, utilizamos o banco de dados MySQL para armazenar e recuperar os dados da aplicação. O MySQL é um sistema de gerenciamento de banco de dados relacional amplamente utilizado devido à sua confiabilidade, desempenho e facilidade de uso.
+
+Para facilitar a configuração e execução do MySQL, o projeto utiliza o Docker. O Docker é uma plataforma que permite empacotar, distribuir e executar aplicativos em contêineres, oferecendo isolamento e portabilidade. É gerado um arquivo compose do docker `docker-compose.yml` onde ao rodar `docker-compose up -d` é gerado um container executando o nosso sql 
